@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "307550219772",
+    "project_id": "volunteer-connect-e1f1e",
+    "storage_bucket": "volunteer-connect-e1f1e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:307550219772:android:7c751f48396d3257d4d679",
+        "android_client_info": {
+          "package_name": "com.jai.volunteer_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyABMg1Y3JVu6QNS5uO9OQihyBsKUrVEvFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
